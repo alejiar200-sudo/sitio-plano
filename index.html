@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">Dev<span>Portfolio</span></div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-subtitle">Hola, soy</p>
+      <h1 class="hero-title">Alex Ramírez</h1>
+      <p class="hero-role" id="typingText"></p>
+      <div class="hero-buttons">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-outline">Contáctame</a>
+      </div>
+    </div>
+    <div class="hero-avatar">
+      <div class="avatar-circle">AR</div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="about" id="sobre-mi">
+    <div class="container">
+      <h2 class="section-title">Sobre mí</h2>
+      <p class="section-desc">
+        Soy desarrollador web apasionado por crear experiencias digitales atractivas y funcionales.
+        Me especializo en front-end y tengo experiencia con tecnologías modernas.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <span class="skill-icon">🌐</span>
+          <h3>HTML &amp; CSS</h3>
+          <p>Maquetado semántico y diseño responsivo</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">⚡</span>
+          <h3>JavaScript</h3>
+          <p>ES6+, DOM, fetch, animaciones</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">⚛️</span>
+          <h3>React</h3>
+          <p>Componentes, hooks, estado y contexto</p>
+        </div>
+        <div class="skill-card">
+          <span class="skill-icon">🔧</span>
+          <h3>Git &amp; GitHub</h3>
+          <p>Control de versiones y colaboración</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="projects" id="proyectos">
+    <div class="container">
+      <h2 class="section-title">Proyectos</h2>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="nombre" placeholder="Tu nombre" required />
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Tu correo" required />
+        </div>
+        <div class="form-group">
+          <textarea id="mensaje" rows="5" placeholder="Tu mensaje" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Alex Ramírez · Hecho con ❤️ y código</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
